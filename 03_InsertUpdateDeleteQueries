@@ -1,0 +1,23 @@
+-- Insert Queries
+INSERT INTO Students
+VALUES (6, 'Karan', 20, 88, 'Ghaziabad');
+
+INSERT INTO Students (id, name, age, marks, city)
+VALUES (7, 'Anjali', 21, 90, 'Delhi');
+
+-- Update Queries
+UPDATE Students
+SET marks = 95
+WHERE id = 1;
+
+UPDATE Students
+SET city = 'Noida'
+WHERE name = 'Aman';
+
+-- Delete Queries
+DELETE FROM Students
+WHERE id = 7;
+
+-- Delete students scoring below 40
+DELETE FROM Students
+WHERE marks < 40;
